@@ -1,0 +1,7 @@
+pycache/
+*.pyc
+
+test_*.py
+*_test.py
+
+data/raw_emails.csv
